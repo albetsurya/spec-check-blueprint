@@ -1,6 +1,6 @@
 # Spec Check Blueprint
 
-**Satu rencana proyek yang bisa dilanjutkan oleh agen AI mana pun.**
+**Spesifikasi yang bisa diuji, tahapan yang jelas, dan handoff lintas agen AI.**
 
 Spec Check Blueprint membantu kamu mengubah ide atau repositori yang sudah berjalan menjadi spesifikasi, daftar tugas bertahap, dan kriteria selesai yang bisa diuji. Keputusan proyek disimpan di Git, jadi saat pindah agen atau memulai sesi baru, kamu tidak perlu menjelaskan semuanya dari awal.
 
@@ -14,7 +14,7 @@ Dari folder proyek tujuan, jalankan dengan Node.js/npm dan Git:
 npx skills add albetsurya/spec-check-blueprint --skill spec-check-blueprint
 ```
 
-Pilih agen tujuan di installer. Untuk melihat skill yang tersedia tanpa memasang:
+Pilih agen tujuan di installer. Jika repositori tidak dapat diakses secara publik, terminal perlu kredensial GitHub yang memiliki akses. Untuk melihat skill yang tersedia tanpa memasang:
 
 ```bash
 npx skills add albetsurya/spec-check-blueprint --list
