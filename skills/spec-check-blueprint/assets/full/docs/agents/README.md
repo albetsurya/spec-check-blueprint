@@ -1,0 +1,25 @@
+# Agent playbooks
+
+Use only the playbooks the current phase needs; these are responsibility checklists, not a requirement to spawn 21 agents.
+
+- [Project Rules](00-project-rules.md)
+- [System Overview](01-system-overview.md)
+- [Architecture Index](02-architecture.md)
+- [Orchestrator](03-orchestrator.md)
+- [Planner](04-planner.md)
+- [Architect](05-architect.md)
+- [Backend](06-backend.md)
+- [Frontend](07-frontend.md)
+- [QA](08-qa.md)
+- [Debug](09-debug.md)
+- [Security Review](10-security.md)
+- [DevOps](11-devops.md)
+- [Reporter](12-reporter.md)
+- [Agent Communication](13-communication.md)
+- [Project Memory](14-project-memory.md)
+- [Workflow](15-workflow.md)
+- [Repository Map](16-repository.md)
+- [Coding Standard](17-coding-standard.md)
+- [Testing Standard](18-testing-standard.md)
+- [Deployment Index](19-deployment.md)
+- [Roadmap](20-roadmap.md)
