@@ -4,13 +4,13 @@ Skill lintas agen untuk menyusun spesifikasi proyek yang bisa dieksekusi dan diu
 
 ## Install
 
-Jalankan dari folder proyek tujuan dengan Node.js/npm, Git, dan akses SSH GitHub ke repo privat ini:
+Jalankan dari folder proyek tujuan dengan Node.js/npm dan Git. Repo publik ini tidak memerlukan akses SSH atau login GitHub untuk instalasi:
 
 ```bash
-npx skills add git@github.com:albetsurya/spec-check-blueprint.git --skill spec-check-blueprint
+npx skills add albetsurya/spec-check-blueprint --skill spec-check-blueprint
 ```
 
-Installer akan meminta pilihan agen. Untuk melihat skill tanpa memasangnya, gunakan perintah yang sama dengan `--list`. Jika Git menggunakan HTTPS dengan kredensial yang memiliki akses, ganti sumber SSH dengan `https://github.com/albetsurya/spec-check-blueprint.git`. Login browser saja tidak memberi akses Git pada terminal. Jangan taruh token dalam command atau URL.
+Installer akan meminta pilihan agen. Untuk melihat skill tanpa memasangnya, gunakan perintah yang sama dengan `--list`.
 
 Installer: [npx skills](https://github.com/vercel-labs/skills/blob/main/docs/commands.md). Skill mengikuti [Agent Skills](https://agentskills.io/specification). Untuk Codex Cloud, commit folder skill hasil pemasangan ke repo proyek tujuan; pada task baru, sebut jalur `SKILL.md` secara eksplisit bila tidak ditemukan otomatis.
 
